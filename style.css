@@ -173,3 +173,15 @@ nav ul li a:hover {
 .btn:hover {
     background-color: var(--accent-hover);
 }
+
+.section-container {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.form-wrapper,
+.content-wrapper {
+    padding: 60px 8%;
+    display: flex;
+    justify-content: center;
+}

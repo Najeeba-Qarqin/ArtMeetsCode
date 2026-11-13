@@ -149,3 +149,11 @@ nav ul li a:hover {
     color: var(--text-muted);
     margin-bottom: 30px;
 }
+
+.about-section .skills-list {
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

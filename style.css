@@ -185,3 +185,28 @@ nav ul li a:hover {
     display: flex;
     justify-content: center;
 }
+
+.main-footer {
+    background: #1e120a;
+    color: #bcada1;
+    text-align: center;
+    padding: 25px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #bcada1;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #d4a373;
+    transform: translateY(-5px);
+}

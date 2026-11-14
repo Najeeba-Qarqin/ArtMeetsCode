@@ -186,27 +186,30 @@ nav ul li a:hover {
     justify-content: center;
 }
 
-.main-footer {
+.site-footer {
     background: #1e120a;
     color: #bcada1;
     text-align: center;
-    padding: 25px;
+    padding: 24px 16px;
 }
 
 .social-icons {
     display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 15px;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 24px;
+    margin-top: 13px;
 }
 
 .social-icons a {
+    display: inline-flex;
     color: #bcada1;
-    font-size: 25px;
-    transition: 0.3s;
+    width: 30px;
+    height: 30px;
 }
 
-.social-icons a:hover {
-    color: #d4a373;
-    transform: translateY(-5px);
+.social-icons svg {
+    width: 28px;
+    height: 28px;
+    fill: currentColor;
 }

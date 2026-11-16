@@ -39,3 +39,96 @@ filterButtons.forEach(button => {
         });
     });
 });
+
+const projects = [
+    {
+        name: "Tribute Page",
+        github: "https://github.com/Najeeba-Qarqin/TributePage",
+        demo: "https://najeeba-qarqin.github.io/TributePage/"
+    },
+    {
+        name: "Product Landing Page",
+        github: "https://github.com/Najeeba-Qarqin/ProductLandingPage",
+        demo: "https://najeeba-qarqin.github.io/ProductLandingPage/"
+    },
+    {
+        name: "Portfolio (HTML & CSS)",
+        github: "https://github.com/Najeeba-Qarqin/Portfolio",
+        demo: "https://najeeba-qarqin.github.io/Portfolio/"
+    },
+    {
+        name: "Palindrome Checker",
+        github: "https://github.com/Najeeba-Qarqin/palindromeChecker",
+        demo: "https://najeeba-qarqin.github.io/palindromeChecker/"
+    },
+    {
+        name: "Roman Numeral Converter",
+        github: "https://github.com/Najeeba-Qarqin/romanNumeralConverter",
+        demo: "https://najeeba-qarqin.github.io/romanNumeralConverter/"
+    },
+    {
+        name: "Telephone Number Validator",
+        github: "https://github.com/Najeeba-Qarqin/Telephone-number-validator-",
+        demo: "https://najeeba-qarqin.github.io/Telephone-number-validator-/"
+    },
+    {
+        name: "Cash Register",
+        github: "https://github.com/Najeeba-Qarqin/CashRegister",
+        demo: "https://najeeba-qarqin.github.io/CashRegister/"
+    },
+    {
+        name: "Pokemon Search App",
+        github: "https://github.com/Najeeba-Qarqin/Pokemon-search-app",
+        demo: "https://najeeba-qarqin.github.io/Pokemon-search-app/"
+    },
+    {
+        name: "Personal Portfolio (JavaScript)",
+        github: "https://github.com/Najeeba-Qarqin/Portfolio-JS",
+        demo: "https://najeeba-qarqin.github.io/Portfolio-JS/"
+    },
+    {
+        name: "Random Quote Machine",
+        github: "https://github.com/Najeeba-Qarqin/random-quote-machine",
+        demo: "https://lively-froyo-eed4af.netlify.app/"
+    },
+    {
+        name: "Markdown Previewer",
+        github: "https://github.com/Najeeba-Qarqin/MarkdownPreviewer/tree/Markdown",
+        demo: "https://profound-clafoutis-1fcdca.netlify.app/"
+    },
+    {
+        name: "ArgHotel",
+        github: "https://github.com/Qarqin/ArgHotel",
+        demo: "https://arg-hotel.netlify.app/"
+    }
+];
+
+const container = document.getElementById("projects-container");
+
+if (container) {
+    container.innerHTML = projects.map((project, index) => `
+        <article class="project-card">
+            <span class="project-number">PROJECT ${String(index + 1).padStart(2, "0")}</span>
+
+            <h3>${project.name}</h3>
+
+            <div class="project-links">
+                ${project.demo ? `
+                    <a href="${project.demo}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                       Live Demo
+                    </a>
+                ` : ""}
+
+                <a href="${project.github}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="github-btn">
+                   GitHub
+                </a>
+            </div>
+        </article>
+    `).join("");
+}

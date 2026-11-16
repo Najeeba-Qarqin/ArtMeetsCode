@@ -132,3 +132,44 @@ if (container) {
         </article>
     `).join("");
 }
+
+const form = document.getElementById('contactForm');
+if (form) {
+    const username = document.getElementById('username');
+    const useremail = document.getElementById('useremail');
+    const usermessage = document.getElementById('usermessage');
+    const successBox = document.getElementById('successBox');
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let isValid = true;
+
+        if (username.value.trim().length < 3) {
+            username.parentElement.classList.add('invalid');
+            isValid = false;
+        } else {
+            username.parentElement.classList.remove('invalid');
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(useremail.value.trim())) {
+            useremail.parentElement.classList.add('invalid');
+            isValid = false;
+        } else {
+            useremail.parentElement.classList.remove('invalid');
+        }
+
+        if (usermessage.value.trim() === '') {
+            usermessage.parentElement.classList.add('invalid');
+            isValid = false;
+        } else {
+            usermessage.parentElement.classList.remove('invalid');
+        }
+
+        if (isValid) {
+            successBox.style.display = 'block';
+            form.reset();
+            setTimeout(() => { successBox.style.display = 'none'; }, 4000);
+        }
+    });
+};

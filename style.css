@@ -234,3 +234,24 @@ nav ul li a:hover {
     background-color: var(--accent-color);
     color: var(--bg-surface);
 }
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.art-card {
+    height: 230px;
+    background: var(--bg-surface);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.art-card img {
+    width: 100%;
+    height: 100%;
+    background-color: #ccc;
+    object-fit: cover;
+}

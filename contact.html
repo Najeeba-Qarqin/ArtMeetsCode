@@ -21,6 +21,34 @@
             </ul>
         </nav>
     </header>
+
+    <main class="form-wrapper">
+        <section class="contact-box">
+            <h2>Get in Touch</h2>
+            <p>Have a question or want to collaborate? Send a message below.</p>
+
+            <form id="contactForm" novalidate>
+                <div class="input-group">
+                    <label for="username">Full Name</label>
+                    <input type="text" id="username" placeholder="Enter your name">
+                    <span class="error-msg" id="nameError">Name must be at least 3 characters.</span>
+                </div>
+                <div class="input-group">
+                    <label for="useremail">Email Address</label>
+                    <input type="email" id="useremail" placeholder="example@gmail.com">
+                    <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+                </div>
+                <div class="input-group">
+                    <label for="usermessage">Your Message</label>
+                    <textarea id="usermessage" rows="5" placeholder="Write your message here..."></textarea>
+                    <span class="error-msg" id="messageError">Message cannot be empty.</span>
+                </div>
+                <button type="submit" class="btn">Send Secure Message</button>
+                <div id="successBox" class="success-alert">Thank you! Your message was sent successfully.</div>
+            </form>
+        </section>
+    </main>
+
     <footer class="site-footer">
         <div class="social-icons" aria-label="Social media links">
             <p>Built with Passion | © 2026</p>

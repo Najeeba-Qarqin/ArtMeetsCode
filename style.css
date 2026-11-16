@@ -213,3 +213,24 @@ nav ul li a:hover {
     height: 28px;
     fill: currentColor;
 }
+
+.filter-menu {
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    margin: 5px;
+    border: 1px solid var(--accent-color);
+    background: transparent;
+    color: var(--accent-color);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-surface);
+}

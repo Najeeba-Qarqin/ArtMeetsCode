@@ -405,3 +405,67 @@ nav ul li a:hover {
     height: 28px;
     fill: currentColor;
 }
+
+@media (max-width:767px) {
+    .site-header {
+        justify-content: center;
+        padding: 13px 4%;
+        gap: 12px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-nav ul {
+        gap: 7px 14px;
+    }
+
+    .main-nav a {
+        font-size: .9rem;
+    }
+
+    .theme-btn {
+        padding: 8px 14px;
+        font-size: .88rem;
+    }
+
+    .hero {
+        padding: 52px 5%;
+    }
+
+    .slideshow-container {
+        height: 240px;
+    }
+
+    .slide-text {
+        left: 5%;
+        bottom: 18px;
+        right: 5%;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .section-container,
+    .projects-section {
+        padding: 34px 5%;
+    }
+
+    .form-wrapper {
+        padding: 32px 5%;
+    }
+
+    .contact-box {
+        padding: 22px 18px;
+    }
+
+    .art-card img {
+        height: 200px;
+    }
+}

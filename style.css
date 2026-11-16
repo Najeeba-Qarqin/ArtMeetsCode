@@ -348,3 +348,67 @@ nav ul li a:hover {
 .project-links a:hover {
     opacity: 0.8;
 }
+.form-wrapper,
+.content-wrapper {
+    padding: 60px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-box {
+    background: var(--bg-surface);
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 550px;
+    width: 100%;
+    box-shadow: 0 4px 20px var(--shadow-color);
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: var(--bg-primary);
+    color: var(--text-main);
+}
+
+.error-msg {
+    color: #e63946;
+    font-size: 12px;
+    display: none;
+    margin-top: 5px;
+}
+
+.input-group.invalid input,
+.input-group.invalid textarea {
+    border-color: #e63946;
+}
+
+.input-group.invalid .error-msg {
+    display: block;
+}
+
+.success-alert {
+    display: none;
+    background: #2a9d8f;
+    color: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}

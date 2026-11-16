@@ -284,3 +284,67 @@ nav ul li a:hover {
 .skill-card p {
     color: var(--text-muted);
 }
+
+.projects-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.section-description {
+    margin: 15px 0 35px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+            minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--bg-surface);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 15px var(--shadow-color);
+    transition: 0.3s ease;
+}
+
+.project-number {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--accent-color);
+}
+
+.project-card h3 {
+    margin: 20px 0;
+    color: var(--text-color);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-links a {
+    text-decoration: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.project-btn {
+    background: var(--accent-color);
+    color: white;
+}
+
+.github-btn {
+    border: 1px solid var(--accent-color);
+    color: var(--text-color);
+}
+
+.project-links a:hover {
+    opacity: 0.8;
+}

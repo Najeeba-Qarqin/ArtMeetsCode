@@ -469,3 +469,26 @@ nav ul li a:hover {
         height: 200px;
     }
 }
+
+@media (max-width:560px) {
+    header .logo {
+        font-size: 12px;
+        width: 10%;
+    }
+
+    nav ul {
+        gap: 1px 0px;
+    }
+
+    nav a {
+        font-size: .8rem;
+    }
+
+    .project-links a {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+    .hero-content h1, h2 {
+        font-size: 22px;
+    }
+}

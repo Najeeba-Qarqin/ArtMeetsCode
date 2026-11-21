@@ -42,11 +42,6 @@ filterButtons.forEach(button => {
 
 const projects = [
     {
-        name: "Tribute Page",
-        github: "https://github.com/Najeeba-Qarqin/TributePage",
-        demo: "https://najeeba-qarqin.github.io/TributePage/"
-    },
-    {
         name: "Product Landing Page",
         github: "https://github.com/Najeeba-Qarqin/ProductLandingPage",
         demo: "https://najeeba-qarqin.github.io/ProductLandingPage/"
@@ -67,22 +62,12 @@ const projects = [
         demo: "https://najeeba-qarqin.github.io/romanNumeralConverter/"
     },
     {
-        name: "Telephone Number Validator",
-        github: "https://github.com/Najeeba-Qarqin/Telephone-number-validator-",
-        demo: "https://najeeba-qarqin.github.io/Telephone-number-validator-/"
-    },
-    {
         name: "Cash Register",
         github: "https://github.com/Najeeba-Qarqin/CashRegister",
         demo: "https://najeeba-qarqin.github.io/CashRegister/"
     },
     {
-        name: "Pokemon Search App",
-        github: "https://github.com/Najeeba-Qarqin/Pokemon-search-app",
-        demo: "https://najeeba-qarqin.github.io/Pokemon-search-app/"
-    },
-    {
-        name: "Personal Portfolio (JavaScript)",
+        name: "Personal Portfolio",
         github: "https://github.com/Najeeba-Qarqin/Portfolio-JS",
         demo: "https://najeeba-qarqin.github.io/Portfolio-JS/"
     },
@@ -90,11 +75,6 @@ const projects = [
         name: "Random Quote Machine",
         github: "https://github.com/Najeeba-Qarqin/random-quote-machine",
         demo: "https://lively-froyo-eed4af.netlify.app/"
-    },
-    {
-        name: "Markdown Previewer",
-        github: "https://github.com/Najeeba-Qarqin/MarkdownPreviewer/tree/Markdown",
-        demo: "https://profound-clafoutis-1fcdca.netlify.app/"
     },
     {
         name: "ArgHotel",
